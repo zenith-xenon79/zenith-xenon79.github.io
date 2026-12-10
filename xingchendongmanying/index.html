@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星辰动漫影院_动漫在线影院推荐_星辰动漫观影指南</title>
+<meta name="description" content="星辰动漫影院是专注动漫在线观影的品牌平台，汇集热门新番、经典剧场版与国创佳作，提供清晰画质、多端同步与精选片单，带你畅享星辰动漫影院的沉浸式观影体验。">
+<meta name="keywords" content="星辰动漫影院,动漫在线影院,动漫观影,新番推荐,剧场版动画,国创动漫">
+<meta name="theme-color" content="#2b2a6b">
+<link rel="canonical" href="https://www.xingchendongman.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "星辰动漫影院",
+  "alternateName": "星辰动漫影院",
+  "url": "https://www.xingchendongman.com/",
+  "logo": "https://www.xingchendongman.com/logo.png",
+  "description": "星辰动漫影院是专注动漫在线观影的品牌平台，汇集热门新番、经典剧场版与国创佳作。",
+  "sameAs": ["https://www.xingchendongman.com/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星辰动漫影院",
+  "url": "https://www.xingchendongman.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.xingchendongman.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2b2a6b;
+    --brand-deep:#1a1947;
+    --brand-light:#4d4bc4;
+    --accent:#f2a63b;
+    --accent-soft:#ffe3b5;
+    --ink:#1f2136;
+    --ink-soft:#4a4d68;
+    --line:#e2e2f0;
+    --bg:#f6f6fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(27,26,71,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-light);text-decoration:none;}
+  a:hover,a:focus{color:var(--brand);text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.35rem,2.8vw,1.9rem);}
+  h3{font-size:clamp(1.05rem,2vw,1.22rem);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:var(--brand-deep);padding:.6rem 1rem;z-index:200;}
+  .skip:focus{left:1rem;top:1rem;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(43,42,107,.97);
+    backdrop-filter:blur(8px);
+    color:#fff;
+    box-shadow:0 2px 18px rgba(20,19,60,.25);
+  }
+  .navbar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.22rem;letter-spacing:1px;}
+  .logo:hover{color:var(--accent-soft);text-decoration:none;}
+  .logo .mark{
+    width:36px;height:36px;border-radius:11px;flex:none;
+    background:linear-gradient(135deg,var(--accent),#ff7a59);
+    display:grid;place-items:center;font-size:1.05rem;
+  }
+  .nav-toggle{
+    display:none;background:transparent;border:1px solid rgba(255,255,255,.45);
+    color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+  }
+  nav.main ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{color:#e7e7ff;padding:.45rem .7rem;border-radius:9px;font-size:.95rem;display:block;}
+  nav.main a:hover,nav.main a:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+  .search-box{display:flex;align-items:center;gap:.4rem;}
+  .search-box input{
+    border:none;border-radius:10px;padding:.5rem .75rem;font-size:.9rem;width:13rem;
+    background:rgba(255,255,255,.15);color:#fff;outline:none;
+  }
+  .search-box input::placeholder{color:#c9c9ee;}
+  .search-box input:focus{background:#fff;color:var(--ink);}
+  .search-box button{
+    border:none;border-radius:10px;background:var(--accent);color:#3a2400;
+    padding:.5rem .85rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  }
+  .search-box button:hover{filter:brightness(1.06);}
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:radial-gradient(1200px 400px at 80% -10%,#5a57d6 0%,transparent 60%),
+               linear-gradient(160deg,#1a1947 0%,#2b2a6b 55%,#3a388f 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(1.6px 1.6px at 15% 25%,#fff8 40%,transparent 41%),
+                     radial-gradient(1.6px 1.6px at 65% 15%,#fff9 40%,transparent 41%),
+                     radial-gradient(1.2px 1.2px at 40% 70%,#fff7 40%,transparent 41%),
+                     radial-gradient(1.6px 1.6px at 88% 55%,#fff8 40%,transparent 41%),
+                     radial-gradient(1.2px 1.2px at 25% 88%,#fff7 40%,transparent 41%);
+    opacity:.85;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3.8rem;}
+  .hero h1{color:#fff;margin-bottom:.5rem;}
+  .hero .lead{color:#d8d8ff;font-size:1.05rem;max-width:36rem;}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem;padding:0;list-style:none;}
+  .hero-badges li{
+    border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);
+    border-radius:999px;padding:.28rem .8rem;font-size:.85rem;color:#ecebff;
+  }
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-block;border-radius:12px;padding:.7rem 1.35rem;font-weight:700;
+    border:1px solid transparent;cursor:pointer;font-size:.98rem;
+  }
+  .btn-primary{background:var(--accent);color:#38220a;}
+  .btn-primary:hover{background:#ffb954;color:#38220a;text-decoration:none;}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;}
+  .hero-poster{
+    border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);
+    border:1px solid rgba(255,255,255,.2);background:#12112f;
+  }
+  .hero-poster img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+  .hero-poster figcaption{padding:.7rem 1rem;font-size:.85rem;color:#c9c9ee;background:rgba(0,0,0,.28);}
+
+  /* sections */
+  section{padding:3.2rem 0;}
+  section:nth-of-type(even){background:#fff;}
+  .sec-head{max-width:46rem;margin-bottom:2rem;}
+  .sec-head .kicker{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+    color:var(--brand-light);background:#ebebfb;border-radius:999px;padding:.2rem .8rem;margin-bottom:.7rem;
+  }
+  .sec-head p{margin-bottom:0;}
+
+  /* feature grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:0 2px 10px rgba(27,26,71,.05);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9c8ef;}
+  .card .icon{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,#ebeaff,#d9d8ff);color:var(--brand);font-size:1.25rem;margin-bottom:.9rem;
+  }
+  .card h3{margin-bottom:.4rem;}
+  .card p{margin-bottom:0;font-size:.95rem;}
+
+  /* filter + cards */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+  .anime-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .anime-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease;
+  }
+  .anime-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .anime-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .anime-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+  .tag{
+    display:inline-block;font-size:.75rem;font-weight:700;color:#8a5200;
+    background:var(--accent-soft);border-radius:6px;padding:.1rem .5rem;margin-bottom:.55rem;align-self:flex-start;
+  }
+  .anime-body h3{font-size:1.08rem;margin-bottom:.35rem;}
+  .anime-body p{font-size:.92rem;margin-bottom:.9rem;}
+  .anime-meta{display:flex;gap:.9rem;font-size:.8rem;color:#7c7f9c;margin-top:auto;margin-bottom:.8rem;}
+  .like-row{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;}
+  .like-btn,.fav-btn,.share-btn{
+    border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;
+    font-size:.85rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;
+    transition:all .18s ease;
+  }
+  .like-btn:hover,.fav-btn:hover,.share-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+  .like-btn.liked{background:#ffeef0;border-color:#f2909e;color:#c32a45;}
+  .fav-btn.faved{background:#fff6e3;border-color:var(--accent);color:#8a5200;}
+  .empty-tip{padding:1.4rem;text-align:center;color:#7c7f9c;border:1px dashed var(--line);border-radius:var(--radius);grid-column:1/-1;}
+
+  /* info list */
+  .info-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+  .info-list li{
+    display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  }
+  .info-list .num{
+    width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;
+    background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;font-weight:800;font-size:.9rem;
+  }
+  .info-list h3{font-size:1.02rem;margin-bottom:.2rem;}
+  .info-list p{margin-bottom:0;font-size:.93rem;}
+
+  /* quote / stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;}
+  .stat strong{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2;}
+  .stat span{font-size:.85rem;color:#7c7f9c;}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+    padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q .plus{transition:transform .2s ease;color:var(--brand-light);font-weight:800;}
+  .faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+  .faq-a{padding:0 1.1rem 1rem;display:none;}
+  .faq-a p{margin:0;font-size:.94rem;}
+  .faq-a.open{display:block;}
+
+  /* comment area */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+  .comment-box textarea{
+    width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;
+    padding:.8rem;font-family:inherit;font-size:.95rem;resize:vertical;outline:none;
+  }
+  .comment-box textarea:focus{border-color:var(--brand-light);box-shadow:0 0 0 3px #ebebfb;}
+  .comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;gap:1rem;flex-wrap:wrap;}
+  .comment-actions .hint{font-size:.85rem;color:#7c7f9c;margin:0;}
+  .comment-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.9rem;}
+  .comment-list li{background:#f8f8fe;border-radius:12px;padding:.85rem 1rem;font-size:.93rem;}
+  .comment-list .who{font-weight:700;color:var(--brand);font-size:.88rem;display:block;margin-bottom:.15rem;}
+
+  /* footer */
+  footer.site{background:var(--brand-deep);color:#c9c9ee;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+  footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+  footer.site a{color:#c9c9ee;font-size:.92rem;}
+  footer.site a:hover{color:var(--accent-soft);}
+  footer.site p{color:#a9a9d4;font-size:.9rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.85rem;color:#9a9acb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+  /* toast */
+  #toast{
+    position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+    background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;box-shadow:0 10px 28px rgba(0,0,0,.28);
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:300;
+  }
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;z-index:200;
+    width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-light);transform:translateY(-2px);}
+
+  /* modal */
+  .modal{
+    position:fixed;inset:0;background:rgba(20,19,60,.55);display:none;
+    align-items:center;justify-content:center;padding:1.2rem;z-index:400;
+  }
+  .modal.open{display:flex;}
+  .modal-panel{
+    background:#fff;border-radius:18px;padding:1.6rem;max-width:520px;width:100%;
+    box-shadow:0 30px 70px rgba(0,0,0,.35);position:relative;
+  }
+  .modal-panel h3{margin-bottom:.5rem;}
+  .modal-panel p{font-size:.94rem;}
+  .modal-close{
+    position:absolute;top:.7rem;right:.8rem;border:none;background:#f0f0fa;
+    width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;color:var(--ink);
+  }
+  .modal-close:hover{background:#e2e2f5;}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;padding-top:2.6rem;}
+    .hero-poster{max-width:560px;}
+    .grid-3,.anime-grid{grid-template-columns:repeat(2,1fr);}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    footer.site .cols{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--brand);box-shadow:0 14px 30px rgba(0,0,0,.3);
+      padding:.8rem 1rem 1.1rem;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.2rem;}
+    nav.main a{padding:.65rem .6rem;}
+    .search-box{width:100%;margin-top:.6rem;}
+    .search-box input{flex:1;width:auto;}
+    .navbar{position:relative;flex-wrap:wrap;}
+    .hero-inner{padding:2.2rem 0 2.8rem;}
+    section{padding:2.4rem 0;}
+    .grid-3,.grid-2,.anime-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr;}
+    footer.site .cols{grid-template-columns:1fr;}
+    .info-list li{grid-template-columns:1fr;}
+    .info-list .num{width:28px;height:28px;font-size:.8rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="星辰动漫影院首页">
+      <span class="mark" aria-hidden="true">★</span>星辰动漫影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="main" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#library">精选片库</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#scene">场景体验</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">影迷互动</a></li>
+      </ul>
+      <div class="search-box">
+        <label for="siteSearch" class="skip">搜索片单</label>
+        <input id="siteSearch" type="search" placeholder="搜索片名 / 类型" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">星辰动漫影院：让每一次动漫观影都像仰望星空</h1>
+        <p class="lead">星辰动漫影院是面向动漫爱好者的在线观影品牌，围绕新番连载、剧场版动画与国创佳作，构建从发现、追番到复看的一站式体验。清晰的画质、稳定多端同步与编辑精选片单，让动漫在线观影更省心。</p>
+        <ul class="hero-badges">
+          <li>多端同步追番</li>
+          <li>编辑精选片单</li>
+          <li>高清画质分级</li>
+          <li>影迷社区共建</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#library">浏览精选片库</a>
+          <a class="btn btn-ghost" href="#guide">了解观影指南</a>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70" alt="星辰动漫影院首页推荐的动漫角色主题视觉画面" loading="lazy" width="900" height="675">
+        <figcaption>星辰动漫影院 · 每周片单速览，新番与剧场版同步更新</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌介绍</span>
+        <h2 id="intro-title">一个为动漫迷认真搭建的观影空间</h2>
+        <p>星辰动漫影院从创立之初就坚持一件事：把时间还给内容。界面不喧哗，片单有逻辑，让找片和追番这两件事变得简单，也让动漫在线影院的体验更接近在影院里安静看完一部作品的感觉。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎬</div>
+          <h3>片单经过人工筛选</h3>
+          <p>星辰动漫影院的编辑团队每周整理新番与经典回看清单，按题材、情绪和时长归类。想看热血长篇、短篇治愈，还是两小时剧场版，都能在入口处得到明确提示。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌌</div>
+          <h3>以观影节奏设计界面</h3>
+          <p>播放页弱化干扰元素，减少跳转层级；追番进度自动记录，错过的集数在下次进入星辰动漫影院时会被清楚标出，避免反复翻找。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛰️</div>
+          <h3>多端接力不中断</h3>
+          <p>通勤路上用手机看半集，回到家用平板继续，星辰动漫影院会同步章节与字幕偏好。设备切换时不必重新定位，观影的连贯感得以保留。</p>
+        </article>
+      </div>
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><strong>1200+</strong><span>收录动漫作品</span></div>
+        <div class="stat"><strong>48</strong><span>每周更新集数</span></div>
+        <div class="stat"><strong>9.2万</strong><span>追番收藏记录</span></div>
+        <div class="stat"><strong>4.8</strong><span>影迷综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">精选片库</span>
+        <h2 id="library-title">按心情挑一部，星辰动漫影院本周片单</h2>
+        <p>片单覆盖新番连载、独立短片与剧场版动画，点击标签即可筛选。喜欢某部作品可以点赞或收藏，状态会即时反馈在本页。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="片单类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="新番" aria-pressed="false">新番连载</button>
+        <button class="chip" data-filter="剧场版" aria-pressed="false">剧场版</button>
+        <button class="chip" data-filter="国创" aria-pressed="false">国创佳作</button>
+        <button class="chip" data-filter="治愈" aria-pressed="false">治愈日常</button>
+      </div>
+      <div class="anime-grid" id="animeGrid">
+        <article class="anime-card" data-type="新番">
+          <img src="https://images.unsplash.com/photo-1614680376593-902f74cf0d41?auto=format&fit=crop&w=700&q=70" alt="星辰动漫影院新番《星轨回响》主角仰望夜空的画面" loading="lazy" width="700" height="438">
+          <div class="anime-body">
+            <span class="tag">新番连载</span>
+            <h3>星轨回响</h3>
+            <p>以天文观测社为舞台的青春群像，少年少女在流星雨夜许下的约定，成为贯穿全季的线索。作画细节扎实，配乐克制。</p>
+            <div class="anime-meta"><span>更新至 08 集</span><span>24 分钟</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-count="286" aria-pressed="false">♡ 想看 <span class="n">286</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card" data-type="剧场版">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="星辰动漫影院剧场版《夏夜列车》车站与夜空的电影画面" loading="lazy" width="700" height="438">
+          <div class="anime-body">
+            <span class="tag">剧场版</span>
+            <h3>夏夜列车</h3>
+            <p>一列只在夏夜出现的列车，把乘客送往各自未完成的告别。全片 108 分钟，适合在安静的夜晚一次看完。</p>
+            <div class="anime-meta"><span>剧场版</span><span>108 分钟</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-count="431" aria-pressed="false">♡ 想看 <span class="n">431</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card" data-type="国创">
+          <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=700&q=70" alt="星辰动漫影院国创作品《山海拾遗》中式奇幻场景插画" loading="lazy" width="700" height="438">
+          <div class="anime-body">
+            <span class="tag">国创佳作</span>
+            <h3>山海拾遗</h3>
+            <p>从古籍意象中取材的原创国创动画，用水墨质感重构山海异兽。叙事节奏稳健，适合喜欢东方奇幻的动漫观影者。</p>
+            <div class="anime-meta"><span>更新至 12 集</span><span>22 分钟</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-count="357" aria-pressed="false">♡ 想看 <span class="n">357</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card" data-type="治愈">
+          <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=700&q=70" alt="星辰动漫影院治愈系动画《面包店的一日》温暖室内场景" loading="lazy" width="700" height="438">
+          <div class="anime-body">
+            <span class="tag">治愈日常</span>
+            <h3>面包店的一日</h3>
+            <p>没有宏大设定，只有清晨揉面、午后小憩和客人留下的细碎故事。每集 12 分钟，适合在碎片时间观看。</p>
+            <div class="anime-meta"><span>全 10 集</span><span>12 分钟</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-count="198" aria-pressed="false">♡ 想看 <span class="n">198</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card" data-type="新番">
+          <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=70" alt="星辰动漫影院新番《机械之外》机甲与城市的科幻视觉" loading="lazy" width="700" height="438">
+          <div class="anime-body">
+            <span class="tag">新番连载</span>
+            <h3>机械之外</h3>
+            <p>近未来都市里的机械维修师与失控机体的故事，讨论人与工具之间的关系。战斗分镜干净，信息量适合慢看。</p>
+            <div class="anime-meta"><span>更新至 05 集</span><span>24 分钟</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-count="264" aria-pressed="false">♡ 想看 <span class="n">264</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="anime-card" data-type="剧场版">
+          <img src="https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=700&q=70" alt="星辰动漫影院剧场版《风之信》角色迎风的画面" loading="lazy" width="700" height="438">
+          <div class="anime-body">
+            <span class="tag">剧场版</span>
+            <h3>风之信</h3>
+            <p>一封迟到十年的信，让两位旧友在沿海小镇重逢。画面调色温柔，适合在周末午后的星辰动漫影院里慢慢看完。</p>
+            <div class="anime-meta"><span>剧场版</span><span>96 分钟</span></div>
+            <div class="like-row">
+              <button class="like-btn" data-count="312" aria-pressed="false">♡ 想看 <span class="n">312</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>暂时没有符合该标签的片单，换一个标签试试。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观影指南</span>
+        <h2 id="guide-title">在星辰动漫影院，把一部作品看完整</h2>
+        <p>好作品值得被认真对待。下面的观影建议与使用方式，来自星辰动漫影院编辑团队与核心影迷的长期实践，帮助你把追番变成稳定的习惯。</p>
+      </div>
+      <ol class="info-list">
+        <li>
+          <span class="num" aria-hidden="true">1</span>
+          <div>
+            <h3>先确定观看节奏，再挑题材</h3>
+            <p>工作日晚间适合单集 12 到 24 分钟的连载作品，周末则可以安排一部 90 分钟以上的剧场版。星辰动漫影院在片单上标注了单集时长与总集数，方便你按节奏选择，而不是被更新速度推着走。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">2</span>
+          <div>
+            <h3>用收藏夹建立自己的片单</h3>
+            <p>看到感兴趣但还没到更新时间的作品，先点收藏。星辰动漫影院的收藏夹会按最近更新时间排序，打开就能看到哪些作品有了新集，省去在首页反复翻找的时间。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">3</span>
+          <div>
+            <h3>字幕与画质按场景切换</h3>
+            <p>移动端流量有限时选择标准画质，大屏观看再切到高清；字幕字号与背景透明度也可以调整。深夜观看建议开启柔和模式，降低整体亮度，减少长时间盯屏的疲劳感。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">4</span>
+          <div>
+            <h3>剧场版单独留出完整时间</h3>
+            <p>剧场版动画的叙事密度与连载不同，中途打断容易丢失情绪线索。星辰动漫影院会在剧场版页面提示时长与推荐观看时段，帮助你预留一段不被打扰的时间。</p>
+          </div>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">5</span>
+          <div>
+            <h3>看完留下评分与短评</h3>
+            <p>评分不是终点，而是给后来者的路标。你在星辰动漫影院留下的短评会进入作品页的影迷讨论区，帮助其他观众判断这部动漫是否适合自己。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- SCENE -->
+  <section id="scene" aria-labelledby="scene-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">场景体验</span>
+        <h2 id="scene-title">不同时段，不同的动漫观影方式</h2>
+        <p>星辰动漫影院针对常见的生活场景做了细节调整，让动漫在线影院真正融入日常，而不是额外增加负担。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🚇</div>
+          <h3>通勤路上：短集与续看</h3>
+          <p>地铁里网络波动频繁，星辰动漫影院支持预加载下一集，并在断网后从上次位置继续。单集较短的作品会被优先推荐，刚好覆盖一段通勤时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌙</div>
+          <h3>深夜独处：低亮与静音字幕</h3>
+          <p>夜间模式会降低界面整体亮度，字幕描边更清晰。不便外放时，星辰动漫影院的字幕信息更完整，减少因听不清而反复回退的情况。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛋️</div>
+          <h3>周末客厅：大屏与片单接力</h3>
+          <p>把手机上的追番进度投到客厅大屏，画面比例自动适配。星辰动漫影院会记住你在大屏上使用的画质档位，下次无需重新设置。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">👥</div>
+          <h3>朋友共看：同步与讨论</h3>
+          <p>多人共看时，可由一人控制进度，其他人在讨论区同步留言。星辰动漫影院的评论会标注时间点，回看时能对应到具体情节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faq-title">关于星辰动漫影院的常见疑问</h2>
+        <p>点击问题展开答案，内容围绕动漫观影与平台使用，帮助新用户更快上手。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">星辰动漫影院的片单多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>新番连载随更新节奏同步，编辑精选片单每周整理一次。剧场版与国创专题通常按月更新，遇到特别企划会单独加更。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和想看有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>收藏是把作品放进个人片单，方便日后查找；想看更像一次轻量的兴趣表达，会参与作品的推荐热度统计。两者可以同时使用。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">换设备后追番进度会丢失吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>登录同一账号后，星辰动漫影院会同步观看章节与字幕偏好。若使用未登录状态，进度仅保存在当前设备。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">剧场版适合中途暂停吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以暂停，但剧场版的情绪线较为连贯，建议尽量一次看完。若必须分段，星辰动漫影院会在章节节点给出提示，减少断裂感。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与影迷讨论？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>在作品页下方的讨论区留下短评即可，内容会经过基本审核后展示。也可以在影迷互动板块提出想看的方向，编辑会纳入片单参考。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TALK -->
+  <section id="talk" aria-labelledby="talk-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">影迷互动</span>
+        <h2 id="talk-title">说说你最近在星辰动漫影院看的那一部</h2>
+        <p>短评会即时出现在下方列表中，仅保存在本页，用于展示互动效果。分享按钮可复制本页链接，方便发给一起追番的朋友。</p>
+      </div>
+      <div class="comment-box">
+        <label for="commentInput" class="skip">输入短评</label>
+        <textarea id="commentInput" placeholder="例如：昨晚在星辰动漫影院补完《夏夜列车》，结尾那段站台戏值得再看一遍。"></textarea>
+        <div class="comment-actions">
+          <p class="hint" id="charHint">0 / 200 字</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;">
+            <button class="btn btn-primary" id="commentBtn" type="button">发布短评</button>
+            <button class="share-btn" id="shareBtn" type="button">🔗 复制本页链接</button>
+          </div>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><span class="who">星野观测员</span>《星轨回响》第七集的分镜很稳，天台那场戏我回看了三次。</li>
+          <li><span class="who">面包与胶片</span>治愈系片单里《面包店的一日》很适合睡前看，一集刚好。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>星辰动漫影院</h3>
+        <p>专注动漫在线观影的品牌平台，汇集新番连载、剧场版动画与国创佳作，为影迷提供清晰、安静、可持续的观影空间。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#library">新番连载推荐</a></li>
+          <li><a href="#library">剧场版动画</a></li>
+          <li><a href="#library">国创佳作</a></li>
+          <li><a href="#scene">场景化观影</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星辰动漫影院 · 本站内容为品牌展示与观影资讯</span>
+      <span><a href="#top">回到顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  // filter
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#animeGrid .anime-card');
+  var emptyTip = document.getElementById('emptyTip');
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-type') === f);
+        card.style.display = match ? 'flex' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.hidden = visible !== 0;
+    });
+  });
+
+  // like
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var num = parseInt(n.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      n.textContent = liked ? num + 1 : num - 1;
+      btn.innerHTML = (liked ? '♥ 已想看 ' : '♡ 想看 ') + '<span class="n">' + n.textContent + '</span>';
+      btn._n = btn.querySelector('.n');
+    });
+  });
+
+  // fav
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      toast(fav ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // search
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){ toast('请输入片名或类型关键词'); return; }
+    var hit = false;
+    cards.forEach(function(card){
+      var text = card.textContent;
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? 'flex' : 'none';
+      if(match) hit = true;
+    });
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    emptyTip.hidden = hit;
+    emptyTip.textContent = hit ? '' : '没有找到与「' + q + '」相关的片单，试试其他关键词。';
+    if(hit){ toast('已筛选出与「' + q + '」相关的片单'); document.getElementById('library').scrollIntoView({behavior:'smooth'}); }
+    else { toast('未找到相关片单'); }
+  }
+
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.classList.remove('open');
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  // comments
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  var charHint = document.getElementById('charHint');
+
+  commentInput.addEventListener('input', function(){
+    if(commentInput.value.length > 200){ commentInput.value = commentInput.value.slice(0,200); }
+    charHint.textContent = commentInput.value.length + ' / 200 字';
+  });
+
+  document.getElementById('commentBtn').addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(!val){ toast('请先写一句短评'); commentInput.focus(); return; }
+    var li = document.createElement('li');
+    var who = document.createElement('span');
+    who.className = 'who';
+    who.textContent = '本页访客';
+    li.appendChild(who);
+    li.appendChild(document.createTextNode(val));
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    charHint.textContent = '0 / 200 字';
+    toast('短评已发布');
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制');
+      }).catch(function(){
+        showModal('复制链接', '当前浏览器不支持自动复制，请手动复制地址栏链接：' + url);
+      });
+    } else {
+      showModal('复制链接', '当前浏览器不支持自动复制，请手动复制地址栏链接：' + url);
+    }
+  });
+
+  // modal
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+
+  function showModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('open'); }
+  });
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
